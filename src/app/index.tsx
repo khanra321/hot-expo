@@ -1,19 +1,32 @@
-import { Link } from 'expo-router'
-import { View, Text } from 'react-native'
+// import { Redirect } from "expo-router";
+import { Link } from "expo-router";
+import {Text, View, StyleSheet } from "react-native";
 
-const Index = () => {
-  return (
-    <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
-      <Text>Home page</Text>
-      {/* <Link href="/about">go to About page</Link> */}
-      <Link style={{color: "blue", fontSize: 20}} href="/about">go to about page</Link>
+export default function Index() {
+  // if (1<2){
+
+  //   return <Redirect href="/(tab)" />;
+  // }
+  return(
+    <View style={styles.coverView}>
+      <Text>This is app.index page</Text>
+      <Link href="/about">Button.about</Link>
+      <Link style={styles.linkText} href="/details">Button.details</Link>
+      <Link style={styles.linkText} href="/overview/index">Button.overview</Link>
+      <Link style={styles.linkText} href="/overview/user">Button.overview/user</Link>
+      <Link style={styles.linkText} href="/user/12435/profile/6789">Button.dynamik userId</Link>
+      <Link style={styles.linkText} href="/product/53421">Button.dynamik productId</Link>
+      
     </View>
-  )
+  ) 
+
+
 }
 
-export default Index
-
-
+const styles = StyleSheet.create({
+  coverView:{ flex: 1, gap: 30, justifyContent: "center", alignItems: "center", },
+  linkText:{ color: "blue"}
+})
 
 
 
