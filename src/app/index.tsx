@@ -1,6 +1,6 @@
 // import { Redirect } from "expo-router";
 import { Link } from "expo-router";
-import {Text, View, StyleSheet } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   // if (1<2){
@@ -12,10 +12,11 @@ export default function Index() {
       <Text>This is app.index page</Text>
       <Link href="/about">Button.about</Link>
       <Link style={styles.linkText} href="/details">Button.details</Link>
-      <Link style={styles.linkText} href="/overview/index">Button.overview</Link>
+      <Link style={styles.linkText} href="/overview">Button.overview</Link>
       <Link style={styles.linkText} href="/overview/user">Button.overview/user</Link>
       <Link style={styles.linkText} href="/user/12435/profile/6789">Button.dynamik userId</Link>
       <Link style={styles.linkText} href="/product/53421">Button.dynamik productId</Link>
+      <Link style={{color: "red"}} href="/docs/Router /Getting-started / advance / tabs ">Slag Button </Link>
       
     </View>
   ) 
