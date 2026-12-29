@@ -3,21 +3,29 @@ import { StyleSheet } from "react-native";
 
 export default function RootLayout() {
   return (
-    <Stack  screenOptions={{
-      headerStyle:{
-        backgroundColor: "red"
-      },
-      headerTintColor:"white",
-      headerTitleAlign:"center",
-      headerTitleStyle:{
-        fontWeight: "100"
-      }
+    <Stack 
+      screenOptions={{
+        headerShown:false,
+        
+      }}>
 
-    }}>
-      <Stack.Screen name="index" options={{title:"Home"}}/>
-      <Stack.Screen name="about" options={{title:"About"}}/>
-      <Stack.Screen name="details" options={{title:"Details"}}/>
+      <Stack.Screen name="tabs" options={{ headerShown: false }}/>
     </Stack>
+    // <Stack  screenOptions={{
+    //   headerStyle:{
+    //     backgroundColor: "red"
+    //   },
+    //   headerTintColor:"white",
+    //   headerTitleAlign:"center",
+    //   headerTitleStyle:{
+    //     fontWeight: "100"
+    //   }
+
+    // }}>
+    //   <Stack.Screen name="index" options={{title:"Home"}}/>
+    //   <Stack.Screen name="about" options={{title:"About"}}/>
+    //   <Stack.Screen name="details" options={{title:"Details"}}/>
+    // </Stack>
     // <Stack screenOptions={{ headerShown: false }}>
     //   <Stack.Screen name="(tab)" />
     //   {/* <Stack.Screen name="index" /> */}

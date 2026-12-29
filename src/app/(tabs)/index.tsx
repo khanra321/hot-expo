@@ -1,36 +1,27 @@
 // import { Redirect } from "expo-router";
 import { Link } from "expo-router";
-import { StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
-  console.log("Index is working.")
-  // if (1<2){
 
-  //   return <Redirect href="/(tab)" />;
-  // }
   return(
-    <View style={styles.coverView}>
-      <Text>This is app.index page</Text>
-      <Link href="/about">about link</Link>
-
-      {/* <Link href="/about">Button.about</Link>
-      <Link style={styles.linkText} href="/details">Button.details</Link>
-      <Link style={styles.linkText} href="/overview">Button.overview</Link>
-      <Link style={styles.linkText} href="/overview/user">Button.overview/user</Link>
-      <Link style={styles.linkText} href="/user/12435/profile/6789">Button.dynamik userId</Link>
-      <Link style={styles.linkText} href="/product/53421">Button.dynamik productId</Link>
-      <Link style={{color: "red"}} href="/docs/Router /Getting-started / advance / tabs ">Slag Button </Link>
-      <Link style={{color: "green"}} href="/sign-in"> singIn page.</Link>
-      <Link style={{color: "green"}} href="/sign-up">singup page.</Link> */}
+    <View style={styles.view}>
+      <Text style={styles.text}>This is app.index page</Text>
+      <Link href="/setting/set">
+        <Pressable style={styles.button}>
+          <Text style={styles.link}>Tap to go new setting page.</Text>
+        </Pressable> </Link>
     </View>
   ) 
-
-
 }
 
 const styles = StyleSheet.create({
-  coverView:{ flex: 1, gap: 30, justifyContent: "center", alignItems: "center", },
-  linkText:{ color: "blue"}
+  view:{flex:1, justifyContent:"center", alignItems: "center", gap: 20},
+  button:{borderWidth: 2, borderColor: "black", borderRadius: 8, paddingVertical: 10, paddingHorizontal: 20, backgroundColor: "yellow"},
+  link:{color: "blue", fontSize: 20},
+  text:{fontSize: 20, color:"green"},
+
+
 })
 
 
