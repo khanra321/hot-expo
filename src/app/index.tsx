@@ -3,6 +3,7 @@ import { Link } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
+  console.log("Index is working.")
   // if (1<2){
 
   //   return <Redirect href="/(tab)" />;
@@ -10,7 +11,9 @@ export default function Index() {
   return(
     <View style={styles.coverView}>
       <Text>This is app.index page</Text>
-      <Link href="/about">Button.about</Link>
+      <Link href="/about">about link</Link>
+
+      {/* <Link href="/about">Button.about</Link>
       <Link style={styles.linkText} href="/details">Button.details</Link>
       <Link style={styles.linkText} href="/overview">Button.overview</Link>
       <Link style={styles.linkText} href="/overview/user">Button.overview/user</Link>
@@ -18,7 +21,7 @@ export default function Index() {
       <Link style={styles.linkText} href="/product/53421">Button.dynamik productId</Link>
       <Link style={{color: "red"}} href="/docs/Router /Getting-started / advance / tabs ">Slag Button </Link>
       <Link style={{color: "green"}} href="/sign-in"> singIn page.</Link>
-      <Link style={{color: "green"}} href="/sign-up" >singup page.</Link>
+      <Link style={{color: "green"}} href="/sign-up">singup page.</Link> */}
     </View>
   ) 
 
