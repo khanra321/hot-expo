@@ -17,7 +17,8 @@ export default function Index() {
       <Link style={styles.linkText} href="/user/12435/profile/6789">Button.dynamik userId</Link>
       <Link style={styles.linkText} href="/product/53421">Button.dynamik productId</Link>
       <Link style={{color: "red"}} href="/docs/Router /Getting-started / advance / tabs ">Slag Button </Link>
-      <Link style= {{color:"green"}} href="/sign-in">sing-in</Link>
+      <Link style={{color: "green"}} href="/sign-in"> singIn page.</Link>
+      <Link style={{color: "green"}} href="/sign-up" >singup page.</Link>
     </View>
   ) 
 
